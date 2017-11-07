@@ -17,7 +17,7 @@ Big data is a term for data sets that are so large or complex that traditional d
 #### Volume: 
 Quantity of stored and generated data; the size determines whether the data set can be considered as “big data” or not.
 #### Variety:
-       Type and nature of data.
+Type and nature of data.
 #### Velocity: 
 Speed with which data is generated and processed to meet demands of users .
 
@@ -37,29 +37,24 @@ In accordance with our project aim, we had to choose a data mining tool that sat
 *	Fast processing of the data (Time complexity should be less)
 *	System requirements should be minimal
 *	Less space and memory utilisation
+
 The tool chosen for data mining:
 Apache’s Hadoop is the tool that we have chosen to implement big data analysis of our data set.
-So now what exactly is Hadoop?
-The Apache Hadoop software library is a framework that allows for the distributed processing of large data sets across clusters of computers using simple programming models.
-      Easy to Implement
-      Hadoop clusters are easy to implement and there is sufficient documentation and other details                 that can be found on the internet. 
-       Versatility
-      A Hadoop cluster can consist of one or more individual nodes, and the languages available in    for implementation.
 
-1.5	Report Organization
+#### 1.5	Report Organization
 a) Establishing a data mining tool to implement big data mining upon
-•	Learn about the basics of big data analysis
-•	Find out what the requirements are for choosing a suitable data mining tool
-•	Find out about the implementation details of each suitable candidate
-•	Choose the one that’s easiest to use while fulfilling criteria like speed, functionality and so on
+*	Learn about the basics of big data analysis
+*	Find out what the requirements are for choosing a suitable data mining tool
+*	Find out about the implementation details of each suitable candidate
+*	Choose the one that’s easiest to use while fulfilling criteria like speed, functionality and so on
 b) Choosing a suitable data file for efficient and useful data mining to be performed
-•	The other key to data mining is that the data file that is to be mined must be worth mining.
-•	Many open source data files are available online. 
-•	Out of these, it is our task to choose a data file that can be used to better any aspect of a current situation
+*	The other key to data mining is that the data file that is to be mined must be worth mining.
+*	Many open source data files are available online. 
+*	Out of these, it is our task to choose a data file that can be used to better any aspect of a current situation
 c) Choosing a suitable graphing tool
-•	To make the mined data and the output generated more appealing to an end user, interactive graphs are necessary
-•	A simple, easy-to-use tool is required
-•	At the same time, it must be powerful enough to execute any of the graphs based on what the outputs are
+*	To make the mined data and the output generated more appealing to an end user, interactive graphs are necessary
+*	A simple, easy-to-use tool is required
+*	At the same time, it must be powerful enough to execute any of the graphs based on what the outputs are
 
 
 
@@ -70,17 +65,16 @@ This is where methods such as clustering and others which are described in the s
 
 Classical techniques of Data mining:
 The classical techniques used for data mining are
-•	Statistics
-Used long before the term data mining was coined to apply to business applications.
+* Statistics
+      Used long before the term data mining was coined to apply to business applications.
 Statistical techniques are driven by the data and are used to discover patterns and build predictive models.
 Statistics is a branch of mathematics concerning the collection and the description of data.
 One thing that is always true about statistics is that there is always data involved,  and usually enough data so that the average person cannot keep track of all the data in their heads.   This is certainly more true today than it was when the basic ideas of probability and statistics were being formulated and refined early this century.
 
-•	Neighborhoods/Nearest Neighbor
-Nearest neighbor prediction technique is one of the oldest techniques used in data mining.
-Nearest neighbor is a prediction technique that is quite similar to clustering. In order to predict what a prediction value is in one record look for records with similar predictor values in the historical database and use the prediction value from the record that it “nearest” to the unclassified record.
+*	Neighborhoods/Nearest Neighbor
+      Nearest neighbor prediction technique is one of the oldest techniques used in data mining. Nearest neighbor is a prediction technique that is quite similar to clustering. In order to predict what a prediction value is in one record look for records with similar predictor values in the historical database and use the prediction value from the record that it “nearest” to the unclassified record.
 
-•	Clustering
+*	Clustering
 Clustering is the method by which like records are grouped together.
 Usually this is done to give the end user a high level view of what is going on in the database.
 Clustering is sometimes used to mean segmentation - which most marketing people will tell you is useful for coming up with a birds eye view of the business.
@@ -88,7 +82,8 @@ This clustering information is then used by the end user to tag the customers in
 
 
 ## 3.	Overview of the proposed system
-3.1 Introduction
+
+### 3.1 Introduction
 The tool chosen for data mining:
 Apache’s Hadoop is the tool that we have chosen to implement big data analysis of our data set.
    So now what exactly is Hadoop?
