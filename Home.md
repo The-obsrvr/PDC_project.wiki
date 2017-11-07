@@ -3,31 +3,31 @@
 Big Data is any set of data that is too large to be processed by traditional processing methods. With the spread of Information Technology and with the increase in the amount of data going digital since the 1990s, handling Big Data efficiently became an issue for universities and corporates alike as the data produced increased in volume with every passing year. Relational Database Systems were unable to handle this data as many parallel servers with considerable processing power would be required to achieve efficient speeds. This prompted the establishment of more specific data mining techniques capable of handling and analysing large datasets. Nowadays, big data mining contributes valuable insight into almost any corporate entity’s business plan, any university’s course curriculum, and is even involved in every Google Search. Handling of big data sets is a problem that many big companies face today. Big data has increased the demand of information management specialists so much so that software AG, Oracle Corporation, IBM, Microsoft, SAP, DMC, HP, and Dell have spent more than $15 billion on software firms specializing in data management and analytics. Through the course of this project, use of data mining techniques to analyze open source data sets, is going to be explored. Also a graphical analysis of certain parameters in the data set will be presented. The most efficient algorithms for data mining shall be employed and easy-to-use graphical interface shall be utilized for the benefit of the user. 
 
 ## 1.	Introduction
-1.1 Theoretical Background
+### 1.1 Theoretical Background
 Big data is a term for data sets that are so large or complex that traditional data processing software are inadequate to deal with them.  
 •	Some of the challenges include capture, storage, analysis, data curation, search, sharing, transfer, visualization, querying, updating and information privacy. 
 •	The term "big data" often refers to the use of predictive analytics, behavior analytics, or certain other advanced data analytics methods that extract value from data, but rarely to a particular size of data set. 
 •	Analysis of data sets can be used to spot business trends, prevent diseases, predict crimes etc.
 •	Developed economies increasingly use data-intensive technologies. There are 4.6 billion mobile-phone subscriptions worldwide, and between 1 billion and 2 billion people accessing the internet. 
-•	Between 1990 and 2005, more than 1 billion people worldwide entered the middle class, which means more people became more literate, which in turn lead to information growth. 
-•	The world's effective capacity to exchange information through telecommunication networks was 281 petabytes in 1986, 471 petabytes in 1993, 2.2 exa-bytes in 2000, 65 exa-bytes in 2007 and predictions put the amount of internet traffic at 667 exa-bytes annually by 2014. 
-•	According to one estimate, one third of the globally stored information is in the form of alphanumeric text and still image data, which is the format most useful for most of the big data applications.
+*	Between 1990 and 2005, more than 1 billion people worldwide entered the middle class, which means more people became more literate, which in turn lead to information growth. 
+*	The world's effective capacity to exchange information through telecommunication networks was 281 petabytes in 1986, 471 petabytes in 1993, 2.2 exa-bytes in 2000, 65 exa-bytes in 2007 and predictions put the amount of internet traffic at 667 exa-bytes annually by 2014. 
+*	According to one estimate, one third of the globally stored information is in the form of alphanumeric text and still image data, which is the format most useful for most of the big data applications.
 
-Characteristics of Big Data:
-Volume: 
+### Characteristics of Big Data:
+#### Volume: 
 Quantity of stored and generated data; the size determines whether the data set can be considered as “big data” or not.
        Variety:
        Type and nature of data.
-Velocity: 
+#### Velocity: 
 Speed with which data is generated and processed to meet demands of users .
 
-1.2 Motivation
+### 1.2 Motivation
 There are over four billion mobile phone subscriptions in the world and almost 70% mobile phone users have access to the internet.
-•	This means that there’s terabytes of data generated/replicated and moved everyday.
-•	To handle this massive amount of data we need proper management of data.
-•	Thus as budding responsible engineers it is our responsibility that we contribute to a solution for this problem
+*	This means that there’s terabytes of data generated/replicated and moved everyday.
+* To handle this massive amount of data we need proper management of data.
+*	Thus as budding responsible engineers it is our responsibility that we contribute to a solution for this problem
 
-1.3 Aim of the proposed work
+### 1.3 Aim of the proposed work
 The aim is to mine data from a data file using big data mining tools or methods. Also we want be to interpret and graph the data in the data file.
 
 1.4 Objectives of the proposed work
