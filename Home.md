@@ -16,7 +16,7 @@ Big data is a term for data sets that are so large or complex that traditional d
 ### Characteristics of Big Data:
 #### Volume: 
 Quantity of stored and generated data; the size determines whether the data set can be considered as “big data” or not.
-       Variety:
+#### Variety:
        Type and nature of data.
 #### Velocity: 
 Speed with which data is generated and processed to meet demands of users .
@@ -30,13 +30,13 @@ There are over four billion mobile phone subscriptions in the world and almost 7
 ### 1.3 Aim of the proposed work
 The aim is to mine data from a data file using big data mining tools or methods. Also we want be to interpret and graph the data in the data file.
 
-1.4 Objectives of the proposed work
+### 1.4 Objectives of the proposed work
 In accordance with our project aim, we had to choose a data mining tool that satisfied the following criteria: -
-•	Easy to implement
-•	Easy to use
-•	Fast processing of the data (Time complexity should be less)
-•	System requirements should be minimal
-•	Less space and memory utilisation
+*	Easy to implement
+*	Easy to use
+*	Fast processing of the data (Time complexity should be less)
+*	System requirements should be minimal
+*	Less space and memory utilisation
 The tool chosen for data mining:
 Apache’s Hadoop is the tool that we have chosen to implement big data analysis of our data set.
 So now what exactly is Hadoop?
