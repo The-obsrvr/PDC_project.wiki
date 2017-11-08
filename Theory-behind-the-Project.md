@@ -91,11 +91,13 @@ The tool chosen for data mining:
 
 Apache’s Hadoop is the tool that we have chosen to implement big data analysis of our data set.
    So now what exactly is Hadoop?
+
    The Apache Hadoop software library is a framework that allows for the distributed processing of large data sets across clusters of computers using simple programming models.
-      Easy to Implement
-      Hadoop clusters are easy to implement and there is sufficient documentation and other details that can be found on the internet. 
-       Versatility
-       A Hadoop cluster can consist of one or more individual nodes, and the languages available in  for implementation.
+
+Easy to Implement:
+Hadoop clusters are easy to implement and there is sufficient documentation and other details that can be found on the internet.
+Versatility:
+A Hadoop cluster can consist of one or more individual nodes, and the languages available in  for implementation.
 
 ### 3.2	Framework, Architecture and Modules for the Proposed System(with explanation)
 Hadoop Distributed File System (HDFS):
