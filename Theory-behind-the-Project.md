@@ -47,10 +47,12 @@ a) Establishing a data mining tool to implement big data mining upon
 *	Find out what the requirements are for choosing a suitable data mining tool
 *	Find out about the implementation details of each suitable candidate
 *	Choose the one that’s easiest to use while fulfilling criteria like speed, functionality and so on
+
 b) Choosing a suitable data file for efficient and useful data mining to be performed
 *	The other key to data mining is that the data file that is to be mined must be worth mining.
 *	Many open source data files are available online. 
 *	Out of these, it is our task to choose a data file that can be used to better any aspect of a current situation
+
 c) Choosing a suitable graphing tool
 *	To make the mined data and the output generated more appealing to an end user, interactive graphs are necessary
 *	A simple, easy-to-use tool is required
