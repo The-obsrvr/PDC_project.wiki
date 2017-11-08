@@ -1,5 +1,5 @@
 
-<p align= "center"> <b> Parallel and Distributed Computing Project </b> <br>
+<p align= "center"> <b> CSE4001 Parallel and Distributed Computing Project </b> <br>
 Documentation <br><br>
 <b> Big Data Analysis using Hadoop Distributed Ecosystem </b> <br><br>
  <em>Submitted in partial fulfillment of <br>
