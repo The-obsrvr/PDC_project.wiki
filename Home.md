@@ -11,7 +11,7 @@ Submitted by <br><br>
 16BCE2004 & Hemant H. Kumar <br><br><br>
 Under the guidance of <br>
 <b> Professor Manoov R. </b><br> Slot: D1 <br><br>
-[[images/http://knowafest.com/files/uploads/VIT%20logo_1-2017092503.jpg]] <br>
+<img src="https://github.com/Sid2110/PDC_project/blob/master/VIT%20logo.jpg" width="178" height="88"> <br>
 School of Computer Science and Engineering <br>
 VELLORE INSTITUTE OF TECHNOLOGY, VELLORE<br>
 Vellore, Tamil Nadu, India -- 632 014 <br><br>
