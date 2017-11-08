@@ -87,30 +87,30 @@ This clustering information is then used by the end user to tag the customers in
 The tool chosen for data mining:
 Apache’s Hadoop is the tool that we have chosen to implement big data analysis of our data set.
    So now what exactly is Hadoop?
-   The Apache Hadoop software library is a framework that allows for the distributed                         processing of large data sets across clusters of computers using simple programming models.
+   The Apache Hadoop software library is a framework that allows for the distributed processing of large data sets across clusters of computers using simple programming models.
       Easy to Implement
-      Hadoop clusters are easy to implement and there is sufficient documentation and other details                   that can be found on the internet. 
+      Hadoop clusters are easy to implement and there is sufficient documentation and other details that can be found on the internet. 
        Versatility
        A Hadoop cluster can consist of one or more individual nodes, and the languages available in  for implementation.
 
-3.2	Framework, Architecture or Module for the Proposed System(with explanation)
+### 3.2	Framework, Architecture or Module for the Proposed System(with explanation)
 Hadoop Distributed File System (HDFS):
-•	Array of storage clusters that holds the actual data
-•	By default Hadoop uses Hadoop Distributed File System though it can use other file systems as well
-•	HDFS is like the bucket of the Hadoop system: You dump in your data an it stays there until you want to do something with it like analyzing it or capturing and exporting a set of data to another tool.
+* Array of storage clusters that holds the actual data
+*	By default Hadoop uses Hadoop Distributed File System though it can use other file systems as well
+*	HDFS is like the bucket of the Hadoop system: You dump in your data an it stays there until you want to do something with it like analyzing it or capturing and exporting a set of data to another tool.
 
 Data Processing Framework and MapReduce:
-•	It’s the tool used to work with the data itself. By default, this is the Java-based system known as MapReduce.
-•	In a “normal” relational database, data is found and analyzed using queries, based on Structured Query Language (SQL).
-•	But Hadoop is like a data warehousing system. It stores data and you can pull data from it.
-•	So it needs a system like MapReduce to process the data
+*	It’s the tool used to work with the data itself. By default, this is the Java-based system known as MapReduce.
+*	In a “normal” relational database, data is found and analyzed using queries, based on Structured Query Language (SQL).
+*	But Hadoop is like a data warehousing system. It stores data and you can pull data from it.
+*	So it needs a system like MapReduce to process the data
 
 
-3.3 Proposed System 
+### 3.3 Proposed System 
   The MapReduce:
-•	MapReduce runs as a series of jobs, with each job essentially a separate Java application that goes out into the data and starts pulling out information as needed.
-•	Using MapReduce instead of a query gives data seekers a lot of power and flexibility, but also adds a lot of complexity.
-•	There are tools to make this easier: Hadoop includes Hive, another Apache application that helps convert query language into MapReduce jobs.
+*	MapReduce runs as a series of jobs, with each job essentially a separate Java application that goes out into the data and starts pulling out information as needed.
+*	Using MapReduce instead of a query gives data seekers a lot of power and flexibility, but also adds a lot of complexity.
+*	There are tools to make this easier: Hadoop includes Hive, another Apache application that helps convert query language into MapReduce jobs.
 
 Working of the MapReduce:
 1.	The Map part is accomplished by the JobTracker dividing computing jobs up into defined pieces
@@ -120,8 +120,8 @@ Working of the MapReduce:
 5.	Once the job is run, the correct subset of data is Reduced back to the central node of the Hadoop cluster, combined with all the other datasets found on all of the cluster’s machines (reducers).
 
 Scattered Across the cluster:
-•	The element that makes Hadoop unique: All of its functions act as distributed systems and not centralized systems.
-•	All of the data sets on one or more machines, and all of the data processing software is housed on another server.
-•	On a Hadoop cluster, the data within HDFS and the MapReduce system are housed on every machine in the cluster.
-•	When a request for information comes in, MapReduce uses two components, a JobTracker that sits on the Hadoop master node, and TaskTrackers that sit out on each node within the Hadoop network.
+*	The element that makes Hadoop unique: All of its functions act as distributed systems and not centralized systems.
+*	All of the data sets on one or more machines, and all of the data processing software is housed on another server.
+*	On a Hadoop cluster, the data within HDFS and the MapReduce system are housed on every machine in the cluster.
+*	When a request for information comes in, MapReduce uses two components, a JobTracker that sits on the Hadoop master node, and TaskTrackers that sit out on each node within the Hadoop network.
 
