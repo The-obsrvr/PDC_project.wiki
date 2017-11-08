@@ -1,1 +1,19 @@
-Welcome to the PDC_project wiki!
+
+<p align= "center"> <b> Parallel and Distributed Computing Project </b> <br>
+Documentation <br><br>
+<b> Big Data Analysis using Hadoop Distributed Ecosystem </b> <br><br>
+ <em>Submitted in partial fulfillment of <br>
+ the requirements for the award of the degree of </em><br>
+<b> Bachelor of Technology in Computer Science and Engineering </b> <br><br>
+Submitted by <br><br>
+15BCE0479 & Aastha Solanki <br>
+15BCE0628 & Siddharth Bhargava <br>
+16BCE2004 & Hemant H. Kumar <br><br><br>
+Under the guidance of <br>
+<b> Professor Manoov R. </b><br> Slot: D1 <br><br>
+{vit_logo} <br>
+School of Computer Science and Engineering <br>
+VELLORE INSTITUTE OF TECHNOLOGY, VELLORE<br>
+Vellore, Tamil Nadu, India -- 632 014 <br><br>
+<b>Fall Semester 2017-2018</b>
+</p> 
