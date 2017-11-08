@@ -1,18 +1,27 @@
 ## 4. Requirement Specifications:
 
 ### 4.1 Hardware Requirement
+
+
 ### 4.2 Software Requirement
+
+
 ### 4.3 Language Used
+
+
 ### 4.4 Data Set Used 
+The input file that we have chosen is that of a product inventory of a chain store located in many places in the United States.
 
-## 5. Modules 
+## System Design
 
-### 5.1 Initialization and Installation of Software
+## 6. Modules 
 
-### 5.2 Development of Mapper and Reducer programs
+### 6.1 Initialization and Installation of Software
 
-### 5.3 Execution of Mapper and Reducer programs
+### 6.2 Development of Mapper and Reducer programs
 
-### 5.4 Visualization of the output obtained from the analysis
+### 6.3 Execution of Mapper and Reducer programs
 
-## 6. Result
+### 6.4 Visualization of the output obtained from the analysis
+
+## 7. Result
