@@ -2,11 +2,11 @@
 
 ### 4.1 Hardware Requirement
 
-We require a computer system which has minimum 8 GB RAM and 8 GB disk space to run the virtual machine. 
+We require a computer system which has minimum 8 GB RAM and 8 GB disk space to run the virtual machine. The system should support 64-bit.
 
 ### 4.2 Software Requirement
 
-We have used Oracle Virtualbox as the virtualization hypervisor on which we ran the Cloudera (python) virtual machine (cloudera-quickstart-vm-5.4.2-0-virtualbox). This gives as the necessary environment required to run the Hadoop ecosystem.
+We have used Oracle Virtualbox as the virtualization hypervisor on which we ran the Cloudera (python) virtual machine (cloudera-quickstart-vm-5.4.2-0-virtualbox). This gives as the necessary environment required to run the Hadoop ecosystem. It uses CentOS. 
 
 ### 4.3 Language Used
 
@@ -45,12 +45,48 @@ Basically there's six tasks involved in data mining: <br>
 
 ## 6. Modules 
 
-### 6.1 Initialization and Installation of Software
+### 6.1 Installation and Initialisation of Software
 
-### 6.2 Development of Mapper and Reducer programs
+The software have been downloaded from the respective websites of VirtualBox and Cloudera. The setup for the cloudera VM can be followed at this link [](https://www.youtube.com/watch?v=L0lPPC5qeyU). 
 
-### 6.3 Execution of Mapper and Reducer programs
+We have set the environment factors like the disk space, RAM, number of CPUs, etc as 8 GB, 8GB, 1 CPU respectively. 
 
-### 6.4 Visualization of the output obtained from the analysis
+After installation, all the required system files are there in the cloudera VM. There is a .jar file that controls the allocation of blocks of data to each individual data node (four in our case). 
+
+### 6.2 Uploading the input file into HDFS:
+
+We used the following steps to add our input file into the hadoop file system.
+
+1) First navigate to the directory containing the file in the Terminal. <br>
+2) type *hadoop fs -put purchases.txt myinput* into the terminal.
+
+### 6.3 Development of Mapper and Reducer programs:
+
+We have performed two types of analysis and for each we have defined the mapper and reducer programs in python. The codes have been uploaded in the Code section of our repository. <br>
+During the allocation process, the mapper code is called to pick out the data required to be stored and analysed.
+
+**Mapper (Written in Python):**
+1. Each line, parsed from the big data file by the jar file, is read in by the mapper.
+2.	Each individual field in the data file is read in.
+3.	In our project, we are finding the details of the total sales, so the only entries needed are store location and cost of each sale.
+
+**Reducer (Written in Python):**
+1.	We have implemented the cluster with only one node. 
+2.	Using the store location as the key and the sum of costs of sales as value, the data is processed and returned to the jar file for further processing and output.
+
+### 6.4 Execution of the Mapper and Reducer programs:
+
+Go to the directory containing your Mapper and reducer codes. Then, type the following command to run the MapReduce program:
+hadoop jar /<location of your jar file/> -mapper mapper.py -reducer reducer.y -file mapper.py -file reducer.py -input myinput -output output1
+
+myinput is the input directory containing your input file while output1 is the output directory where Hadoop will create and store the output file.
+
+Same procedure can be followed to do the second analysis.
+
+
+
+
+### 6.5 Visualization of the output obtained from the analysis
+
 
 ## 7. Result
