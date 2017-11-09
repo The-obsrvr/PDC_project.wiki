@@ -13,7 +13,8 @@ We have used Oracle Virtualbox as the virtualization hypervisor on which we ran 
 The mapper and reducer files have been coded in Python language. Basic knowledge of the Hadoop ecosystem is required to implement this project.
 
 ### 4.4 Data Set Used 
-The input file that we have chosen is that of a product inventory of a chain store located in many places in the United States.
+The input file that we have chosen is that of a product inventory of a chain store located in many places in the United States. <br>
+The dataset, purchases.txt contains six columns separated by tab spaces.
 
 ![purchases.txt](https://github.com/Sid2110/PDC_project/blob/master/PaymentAnalysis/hadoop_purchase.JPG)
 
@@ -103,7 +104,7 @@ The graphs have been developed from the output files we got from Hadoop.
 
 ![Credit Analysis](https://github.com/Sid2110/PDC_project/blob/master/PaymentAnalysis/hadoop_credit.JPG)
 
-
+**The complete implementation of our project can be seen at the following YouTube link:** 
 ## 7. Result
 
 From the first analysis we did, we can infer from the graphs which stores are making the most revenue in that time period and which are making the least. From the analysis, we can then distribute the resources like the inventory, advertising, etc to the stores that require them.
