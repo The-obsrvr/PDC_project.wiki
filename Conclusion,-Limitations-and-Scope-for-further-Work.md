@@ -26,3 +26,9 @@ Some of the cases when MapReduce doesn’t work very well:<br>
 
 • We were only able to use one reducer. <br>
 • There was only a single node In our data set as we were not able to get a multitude cluster. <br>
+
+## Conclusion:
+
+We were able to successfully to implement big data analysis inside the Hadoop ecosystem. Based on our project, we saw how Hadoop system can efficiently process the data and give accurate results. Inferences can be made from the analysis  done on the big data and organisations as well as individuals can make smart decisions based on the same. Using the distributed systems, we can successfully speed up the processing and handle large amount of data concurrently with proper synchronization
+ and coherency.
+
