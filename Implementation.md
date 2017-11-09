@@ -47,7 +47,7 @@ Basically there's six tasks involved in data mining: <br>
 
 ### 6.1 Installation and Initialisation of Software
 
-The software have been downloaded from the respective websites of VirtualBox and Cloudera. The setup for the cloudera VM can be followed at this link [](https://www.youtube.com/watch?v=L0lPPC5qeyU). 
+The software have been downloaded from the respective websites of VirtualBox and Cloudera. The setup for the cloudera VM can be followed at this link [Setting up Cloudera VM](https://www.youtube.com/watch?v=L0lPPC5qeyU). 
 
 We have set the environment factors like the disk space, RAM, number of CPUs, etc as 8 GB, 8GB, 1 CPU respectively. 
 
@@ -88,5 +88,12 @@ Same procedure can be followed to do the second analysis.
 
 ### 6.5 Visualization of the output obtained from the analysis
 
+The graphs have been developed from the output files we got from Hadoop. 
 
 ## 7. Result
+
+From the first analysis we did, we can infer from the graphs which stores are making the most revenue in that time period and which are making the least. From the analysis, we can then distribute the resources like the inventory, advertising, etc to the stores that require them.
+
+From the second analysis we did, we have seen which mode of payment is popular at any given store and see in which which stores cash mode is popular and in which stores, credit mode is popular. Thus based on the analysis, the company handling these stores, can introduce the appropriate supporting technology like the PIN machines etc. to the stores where credit cards are more popular.
+
+The analysis can be made more accurate by introducing more features as well as more data, thereby making more precise and accurate analysis.
