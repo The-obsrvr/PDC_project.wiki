@@ -2,8 +2,9 @@
 <p align= "center"> <b> CSE4001 Parallel and Distributed Computing Project </b> <br>
 Documentation <br><br>
 <b> Big Data Analysis using Hadoop Distributed Ecosystem </b> <br><br>
-<b> Video Demo Available Here: [Link Text](https://youtu.be/qX8fcuilMWc) </b> <br><br>
- <em>Submitted in partial fulfillment of <br>
+<b> Video Demo Available Here:  </b> <br><br>
+[Link Text](https://youtu.be/qX8fcuilMWc) 
+<em>Submitted in partial fulfillment of <br>
  the requirements for the award of the degree of </em><br>
 <b> Bachelor of Technology in Computer Science and Engineering </b> <br><br>
 Submitted by <br><br>
