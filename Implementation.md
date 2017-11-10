@@ -104,7 +104,7 @@ The graphs have been developed from the output files we got from Hadoop.
 
 ![Credit Analysis](https://github.com/Sid2110/PDC_project/blob/master/PaymentAnalysis/hadoop_credit.JPG)
 
-**The complete implementation of our project can be seen at the following YouTube link:** 
+**The complete implementation of our project can be seen at the following YouTube link:** [https://youtu.be/qX8fcuilMW](https://youtu.be/qX8fcuilMW)
 ## 7. Result
 
 From the first analysis we did, we can infer from the graphs which stores are making the most revenue in that time period and which are making the least. From the analysis, we can then distribute the resources like the inventory, advertising, etc to the stores that require them.
