@@ -2,7 +2,7 @@
 <p align= "center"> <b> CSE4001 Parallel and Distributed Computing Project </b> <br>
 Documentation <br><br>
 <b> Big Data Analysis using Hadoop Distributed Ecosystem </b> <br><br>
-<b> Video Demo Available Here: [PDC Video Demo](https://youtu.be/qX8fcuilMWc)</b> <br><br> 
+ <br>
 <em>Submitted in partial fulfillment of <br>
  the requirements for the award of the degree of </em><br>
 <b> Bachelor of Technology in Computer Science and Engineering </b> <br><br>
@@ -12,6 +12,7 @@ Submitted by <br><br>
 16BCE2004 & Hemant H. Kumar <br><br><br>
 Under the guidance of <br>
 <b> Professor Manoov R. </b><br> Slot: D1 <br><br>
+<b> Video Demo Available Here: [PDC Project Video Demo](https://youtu.be/qX8fcuilMWc) </b> <br><br>
 <img src="https://github.com/Sid2110/PDC_project/blob/master/VIT%20logo.jpg" width="178" height="88"> <br>
 School of Computer Science and Engineering <br>
 VELLORE INSTITUTE OF TECHNOLOGY, VELLORE<br>
